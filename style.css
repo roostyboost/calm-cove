@@ -1,0 +1,31 @@
+body { 
+    background: linear-gradient(to bottom, #87CEEB, #4682B4); 
+    font-family: 'sans-serif'; 
+    text-align: center; 
+    padding: 40px 20px; 
+    line-height: 1.5; 
+    font-size: 18px; 
+}
+h1 { 
+    color: #20B2AA; 
+    font-size: 32px; 
+}
+p { 
+    font-size: 20px; 
+    margin: 20px 0;
+}
+button { 
+    font-size: 28px; 
+    margin: 15px; 
+    padding: 15px; 
+    border: none; 
+    border-radius: 15px; 
+    background: rgba(255,255,255,0.8); 
+}
+#response { 
+    margin-top: 30px; 
+    font-size: 20px; 
+    color: #228B22; 
+    padding: 10px;
+    background: rgba(255,255,255,0.7);
+}
